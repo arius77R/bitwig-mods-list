@@ -26,6 +26,8 @@ For manual installation, follow the instructions in the individual source reposi
 | Mods | [fatyzzz/fatyzzz-tools](https://github.com/fatyzzz/fatyzzz-tools) | Mods by fatyzzz: Beats+ Slice, audio quantize, transients, tempo and MP3 gap trim, default track preset, trackpad gestures. |
 | Mods | [arius77R/bitwig-mods](https://github.com/arius77R/bitwig-mods) | Mods by MariusR: Rack View. |
 | Mods | [Dimik2/bitwig-mods](https://github.com/Dimik2/bitwig-mods) | Mods by BADWOR7H: ElevenLabs Integration, Export Cue Sections and Snapshots, Snap & Grid Controls, Close / Reopen All Windows, Consolidate Notes, Click Away Keeps Typed Value. |
+| Mods | [redtile21/patchbay-mods](https://github.com/redtile21/patchbay-mods) | Mods by redtile21: Arrangements, EB Strip Console (companion of the EB BlackStrip channel strip), Default Tracks, Save New Version. |
+| Devices | [redtile21/Patchbay-devices](https://github.com/redtile21/Patchbay-devices) | Devices by redtile21: the EB BlackStrip channel strip, nine processing units, EB Enhance and EB Visualizer. |
 
 ## How the repository is laid out
 
