@@ -25,6 +25,7 @@ For manual installation, follow the instructions in the individual source reposi
 | Mods | [fchorney/sp-bitwig-mods](https://github.com/fchorney/sp-bitwig-mods) | Mods by fchorney. |
 | Mods | [fatyzzz/fatyzzz-tools](https://github.com/fatyzzz/fatyzzz-tools) | Mods by fatyzzz: Beats+ Slice, audio quantize, transients, tempo and MP3 gap trim, default track preset, trackpad gestures. |
 | Mods | [arius77R/bitwig-mods](https://github.com/arius77R/bitwig-mods) | Mods by MariusR: Rack View. |
+| Mods | [Dimik2/bitwig-mods](https://github.com/Dimik2/bitwig-mods) | Mods by BADWOR7H: ElevenLabs Integration, Export Cue Sections and Snapshots, Snap & Grid Controls, Close / Reopen All Windows, Consolidate Notes, Click Away Keeps Typed Value. |
 
 ## How the repository is laid out
 

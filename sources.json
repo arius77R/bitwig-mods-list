@@ -12,6 +12,7 @@
     { "group": "devices", "repo": "fchorney/sp-bitwig-devices", "note": "Devices by fchorney" },
     { "group": "mods", "repo": "fchorney/sp-bitwig-mods", "note": "Mods by fchorney" },
     { "group": "mods", "repo": "fatyzzz/fatyzzz-tools", "note": "Mods by fatyzzz: ... trackpad gestures" },
-    { "group": "mods", "repo": "arius77R/bitwig-mods", "note": "Mods by MariusR: Rack View" }
+    { "group": "mods", "repo": "arius77R/bitwig-mods", "note": "Mods by MariusR: Rack View" },
+    { "group": "mods", "repo": "Dimik2/bitwig-mods", "note": "Mods by BADWOR7H: ElevenLabs Integration, Export Cue Sections and Snapshots, Snap & Grid Controls, Close / Reopen All Windows, Consolidate Notes, Click Away Keeps Typed Value" }
   ]
 }
