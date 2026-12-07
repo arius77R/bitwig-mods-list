@@ -1,0 +1,50 @@
+# Builds catalog.json: the release lists and file trees of every source Patchbay Launcher knows
+# (sources.json here plus the launcher's built-in ones), so launchers read one raw file instead of
+# spending GitHub's 60 API requests an hour per address. Runs every 30 minutes with this repository's
+# own GITHUB_TOKEN (no secrets to set up) and commits catalog.json only when it changed.
+name: catalog
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - sources.json
+      - scripts/build_catalog.py
+      - .github/workflows/catalog.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # actions/checkout v4.3.1, pinned by commit
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5
+      - name: Build catalog.json
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/build_catalog.py --out catalog.json
+      - name: Commit when it changed
+        run: |
+          if [ -z "$(git status --porcelain -- catalog.json)" ]; then
+            echo "catalog.json unchanged"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add catalog.json
+          git commit -m "catalog.json: $(date -u +%Y-%m-%dT%H:%MZ)"
+          # someone may have pushed meanwhile: take theirs in, try again
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+          done
+          exit 1
