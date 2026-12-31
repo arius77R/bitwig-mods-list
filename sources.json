@@ -23,6 +23,7 @@
     { "group": "mods", "repo": "sgorpi/bitwig-mods", "note": "Mods by Sgorpi: Piano Roll: Tracker, a tracker-style pattern editor in the Detail Editor" },
     { "group": "devices", "repo": "hlozvil/bitwig-mods", "note": "Devices by hlozvil: Sync Scope (folder devices)" },
     { "group": "themes", "repo": "hlozvil/bitwig-mods", "note": "Themes by hlozvil: Minimal Medium Dark (folder themes)" },
-    { "group": "mods", "repo": "PopolQue/bitwig-mods", "note": "Mods by PopolQue for the Grid: Grid Blueprints, Grid Containers, Grid Smart Rename" }
+    { "group": "mods", "repo": "PopolQue/bitwig-mods", "note": "Mods by PopolQue for the Grid: Grid Blueprints, Grid Containers, Grid Smart Rename" },
+    { "group": "mods", "repo": "diskettex/spectrogram-clips", "note": "Mods by diskettex: Spectrogram Clips, audio clip spectrograms" }
   ]
 }
